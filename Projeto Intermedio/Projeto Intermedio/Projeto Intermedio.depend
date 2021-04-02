@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1617236263 source:/media/sf_Repository/Prog/Projeto Intermedio/Projeto Intermedio/main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
