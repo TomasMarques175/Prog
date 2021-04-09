@@ -2,38 +2,55 @@
 //Tomás Marques nº 100104 MEEC
 
 #include <stdio.h>
-#include <time.h>
 #include <stdlib.h>
+#include <time.h>
 
-
-void init_TTTboard(char [][9]);
+/*void init_TTTboard(char [][9]);
 const int linhas = 9;
 const int colunas = 9;
 void joga_TTTboard(char,char [9][9]);
-//int board[linhas][colunas];
+*/
 
 int main()
 {
-    int dificuldade;
 
-    do{
+/*
+    int RAND_NUM;
+    int lower = 0, upper = 9;
+
+    srand(time(NULL));
+
+    RAND_NUM = (rand() % (upper - lower + 1)) + lower;
+
+    printf("%d", RAND_NUM);
+*/
+
+/*
+        do{
+            int dificuldade;
+
         printf("Escolha uma das 3 dificuldades do jogo(insira um número entre 1 e 3):\n");
         scanf("%d", &dificuldade);
+
             if(dificuldade == 1){
                 printf("facil\n");
+                EXIT_SUCCESS;
             }else if(dificuldade == 2){
                 printf("normal\n");
+                EXIT_SUCCESS;
             }else if(dificuldade == 3){
                 printf("dificil\n");
+                EXIT_SUCCESS;
             }else{
-                printf("Tente novamente agora com um número entre 1 e 3\n");
+                printf("Tente novamente\n");
             }
             }while(dificuldade != 1 || dificuldade != 2 || dificuldade != 3);
+*/
 
-    /*system("COLOR FC");
+//    system("COLOR FC");
 
-    int i,j,k=0,x,y,chk=0,win=0,uposa[5][2],uposb[4][2],uposd[3][2],uposc[2][2],a=0,b=0,c=0,d=0,probab,diff;
-    char gridu[10][10],griduv[10][10],gridc[10][10],gridcv[10][10],orin[2],tempstr[10];
+    int i,j;
+    char gridu[11][11],griduv[11][11],gridc[11][11],gridcv[11][11];
 
     for(i = 1 ; i < 10; i++)
     {
@@ -58,14 +75,12 @@ int main()
             printf(" ");
         }
         printf("%d ",i);
-        for(j=0;j<9;j++)
+        for(j=0;j<10;j++)
             printf("%c ",gridu[i][j]);
         printf("\n");
 
     }
     printf("            A B C D E F G H");
-    */
-
 
 
     return 0;
